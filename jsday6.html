@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        document.write("<h2>Task no 1:Create a function that prints Hello, World!</h2>");
+        function greet() {
+            document.write("Hello, world!");
+        }
+        greet();
+        document.write("<hr>");
+        document.write("<h2>Task no 2:Write a function that takes a number and returns its cube. </h2>")
+        let number = function (a) {
+            return a * a * a;
+        }
+        document.write("The Value of 4 cube is " + number(4));
+        document.write("<hr>");
+        document.write("<h2>Task no 3:Write a function to check if a number is even or odd.</h2>");
+        function checkEvenOdd(num) {
+            return (num % 2 === 0) ? "Even" : "Odd";
+        }
+        document.write(`The number 10 is ${checkEvenOdd(10)}.<br>`);
+        document.write(`The number 3 is ${checkEvenOdd(3)}.`);
+        document.write("<hr>");
+        document.write("<h2>Task no 4:Write a function to find the factorial of a number.</h2>");
+        function factorialRecursive(n) {
+            if (n === 0 || n === 1) {
+                return 1;
+            }
+
+            return n * factorialRecursive(n - 1);
+        }
+
+        document.write("Factorial of 5:", factorialRecursive(5) + "<br>");
+        document.write("Factorial of 0:", factorialRecursive(0));
+        document.write("<hr>");
+        document.write("<h2>Task no 5:Create a function to return the sum of two numbers.</h2>");
+        const add = (a, b) => a + b;
+        document.write("The sum of Two Number of  3 and 6  is " + add(3, 6));
+        document.write("<hr>");
+        document.write("<h2>Task no 6:Write a function that returns the largest of three numbers.</h2>")
+        function findmax(num1, num2, num3) {
+            return Math.max(num1, num2, num3);
+        }
+        document.write("The largest Number is " + findmax(100, 200, 300));
+        document.write("<hr>");
+        document.write("<h2>Task no 7:Write a function that checks if a string is a palindrome.</h2>");
+
+        function isPalindrome(str) {
+            const cleanStr = str.toLowerCase();
+
+            const reversedStr = cleanStr.split('').reverse().join('');
+
+            return cleanStr === reversedStr;
+        }
+
+
+        const testString1 = "madam";
+        const testString2 = "hello";
+
+        document.write(`"${testString1}" is a palindrome: ${isPalindrome(testString1)}<br>`);
+        document.write(`"${testString2}" is a palindrome: ${isPalindrome(testString2)}<br>`);
+        document.write("<hr>");
+        document.write("<h2>Task no 8:Create a function to convert Celsius to Fahrenheit.</h2>");
+
+
+        const celsiusToFahrenheit = (celsius) => (celsius * 9 / 5) + 32;
+
+        const tempCelsius = 25;
+        const tempFahrenheit = celsiusToFahrenheit(tempCelsius);
+
+        document.write(`${tempCelsius}°C is ${tempFahrenheit}°F<br>`);
+        document.write(`0°C is ${celsiusToFahrenheit(0)}°F`);
+        document.write("<hr>");
+        document.write("<h2>Task no 9:Write a function to calculate the simple interest.</h2>");
+
+        function calculateSimpleInterest(principal, rate, time) {
+            // Simple Interest formula: SI = (P * R * T) / 100
+            let simpleInterest = (principal * rate * time) / 100;
+
+            document.write("<h2>Simple Interest Calculation</h2>");
+            document.write("<p>Principal Amount: $" + principal + "</p>");
+            document.write("<p>Annual Interest Rate: " + rate + "%</p>");
+            document.write("<p>Time in Years: " + time + "</p>");
+            document.write("<h3>Calculated Simple Interest: $" + simpleInterest.toFixed(2) + "</h3>");
+        }
+
+        calculateSimpleInterest(1000, 5, 2);
+        document.write("<hr>");
+        document.write("<h2>Task no 10:Create a function that reverses an array</h2>");
+
+        function reverseArrayBuiltIn(arr) {
+            document.write("<p>Original Array: [" + arr.join(", ") + "]</p>");
+            arr.reverse();
+
+            document.write("<p>Reversed Array: [" + arr.join(", ") + "]</p>");
+        }
+        let fruits = ["Apple", "Banana", "Cherry"];
+        reverseArrayBuiltIn(fruits);
+        document.write("<hr>");
+        document.write("<h2>Task no 11: Write a function that counts the number of vowels in a string.</h2>");
+        function countVowels(str) {
+            let count = 0;
+            const vowels = 'aeiouAEIOU';
+
+            for (let i = 0; i < str.length; i++) {
+                if (vowels.indexOf(str[i]) !== -1) {
+                    count++;
+                }
+            }
+            return count;
+        }
+        document.write("The Number Of vowels in given string of Hello Good Mrng is " + countVowels("Hello Good Mrng"));
+        document.write("<hr>")
+        document.write("<h2>Task no 12:Write an arrow function that doubles each number in an array.</h2>");
+        const doubleNumbers = (numbers) => {
+
+            return numbers.map(number => number * 2);
+        };
+
+
+        const originalArray = [1, 2, 3, 4, 5];
+
+        const doubledArray = doubleNumbers(originalArray);
+
+        document.write("Original Array:", originalArray + "<br>");
+        document.write("Doubled Array:", doubledArray);
+        document.write("<hr>")
+        document.write("<h2>Task no 13:Create a function that takes a callback and calls it.</h2>");
+
+        const callTheCallback = (callback) => {
+            callback();
+        };
+
+        const sayGoodbye = () => {
+            document.write("Goodbye!");
+        };
+        callTheCallback(sayGoodbye);
+        document.write("<hr>");
+        document.write("<h2>Task no 14:Create a function to find the maximum of three numbers</h2>");
+        function findMaximumConcise(a, b, c) {
+            return Math.max(a, b, c);
+        }
+
+        const x = 500;
+        const y = 120;
+        const z = 800;
+
+        document.write(`The maximum value is: ${findMaximumConcise(x, y, z)}`);
+        document.write("<hr>");
+        document.write("<h2>Task no 15:Write a function that checks if a string is a palindrome</h2>");
+        function isPalindrome(str) {
+            const cleanStr = str.toLowerCase();
+
+            const reversedStr = cleanStr.split('').reverse().join('');
+
+            return cleanStr === reversedStr;
+        }
+
+
+        const testStr1 = "DaD";
+        const testStr2 = "hai";
+
+        document.write(`"${testStr1}" is a palindrome: ${isPalindrome(testStr1)}<br>`);
+        document.write(`"${testStr2}" is a palindrome: ${isPalindrome(testStr2)}<br>`);
+        document.write("<hr>");
+        document.write("<h2>Task no 16:Create a function to calculate the area of a circle</h2>");
+        function circle(r) {
+            return 3.14 * r * r;
+        }
+        document.write(circle(3));
+        document.write("<hr>");
+        document.write("<h2>Task no 17: Write a function that capitalizes the first letter of each word in a sentence</h2>");
+        const s1 = "javaScript";
+        const s2 = s1.charAt(0).toUpperCase() + s1.slice(1);
+        document.write(s2);
+        document.write("<hr>");
+        document.write("<h2>Task no 18:Create a function that returns the reverse of a string</h2>");
+        function reverseString(inputString) {
+
+            const charArray = inputString.split('');
+
+
+            const reversedArray = charArray.reverse();
+
+
+            const reversedString = reversedArray.join('');
+
+            document.write("Original string: " + inputString + "<br>");
+            document.write("Reversed string: " + reversedString);
+        }
+        reverseString("Hello World");
+        document.write("<hr>");
+        document.write("<h2>Task no 19: Create a function that counts vowels and consonants in a string</h2>");
+        function countVowelsAndConsonants(inputString) {
+            let vowels = 0;
+            let consonants = 0;
+            const vowelList = "aeiou";
+
+            const lowerCaseString = inputString.toLowerCase();
+
+            for (let i = 0; i < lowerCaseString.length; i++) {
+                const char = lowerCaseString[i];
+
+                if (char >= 'a' && char <= 'z') {
+                    if (vowelList.includes(char)) {
+                        vowels++;
+                    } else {
+                        consonants++;
+                    }
+                }
+            }
+
+            document.write(`String: "${inputString}"<br>`);
+            document.write(`Number of Vowels: ${vowels}<br>`);
+            document.write(`Number of Consonants: ${consonants}`);
+        }
+
+        countVowelsAndConsonants("Hello World");
+        document.write("<hr>");
+        document.write("<h2>Task no 20: Write a function to check if a number is prime or not</h2> ");
+
+        function isPrimeSimple(num) {
+            if (num <= 1) {
+                document.write(`${num} is not prime.`);
+                return;
+            }
+            for (let i = 2; i < num / 2; i++) {
+                if (num % i === 0) {
+                    document.write(`${num} is not prime.`);
+                    return;
+                }
+            }
+
+            document.write(`${num} is prime.`);
+        }
+        isPrimeSimple(11);
+
+
+    </script>
+</body>
+
+</html>
